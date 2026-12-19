@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="freestylecraft"
+version="1.0.0"
+displayName="FreestyleCraft"
+description='''
+Rap battle mod with mobs and bosses. No config needed — hit a mob or get hit to start a battle!
+'''
+
+[[dependencies.freestylecraft]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.freestylecraft]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

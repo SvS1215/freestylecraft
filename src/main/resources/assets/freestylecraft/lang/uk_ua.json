@@ -1,0 +1,19 @@
+{
+  "freestylecraft.menu.title": "Налаштування Реп-Баттлу",
+  "freestylecraft.mode.fast": "Швидкий суддя",
+  "freestylecraft.mode.rhythm": "Тільки ритм",
+  "freestylecraft.difficulty.easy": "Легка (прості слова)",
+  "freestylecraft.difficulty.normal": "Середня",
+  "freestylecraft.difficulty.hard": "Складна",
+  "freestylecraft.battle.pause": "Пауза",
+  "freestylecraft.battle.resume": "Продовжити",
+  "freestylecraft.battle.started": "Баттл розпочато проти %s! Ціль: %d балів (%d BPM)",
+  "freestylecraft.battle.coop_joined": "Другий гравець приєднався до спільної чітки!",
+  "freestylecraft.battle.coop_failed": "Неможливо приєднатися: недостатньо рядків або баттл повний.",
+  "freestylecraft.battle.win": "ПЕРЕМОГА над %s! Рахунок: %d",
+  "freestylecraft.battle.lose": "Спроба невдала! Залишилось спроб: %d",
+  "freestylecraft.battle.gameover": "Поразка в баттлі проти %s.",
+  "freestylecraft.hud.wins": "Перемог над %s: %d",
+  "freestylecraft.key.menu": "Відкрити меню FreestyleCraft",
+  "freestylecraft.key.category": "FreestyleCraft"
+}

@@ -1,0 +1,19 @@
+{
+  "freestylecraft.menu.title": "Rap Battle Settings",
+  "freestylecraft.mode.fast": "Fast Judge",
+  "freestylecraft.mode.rhythm": "Rhythm Only",
+  "freestylecraft.difficulty.easy": "Easy (Simple words)",
+  "freestylecraft.difficulty.normal": "Normal",
+  "freestylecraft.difficulty.hard": "Hard",
+  "freestylecraft.battle.pause": "Pause",
+  "freestylecraft.battle.resume": "Resume",
+  "freestylecraft.battle.started": "Battle started vs %s! Target: %d pts (%d BPM)",
+  "freestylecraft.battle.coop_joined": "Second player joined the cypher!",
+  "freestylecraft.battle.coop_failed": "Cannot join: not enough lines or battle is full.",
+  "freestylecraft.battle.win": "VICTORY vs %s! Score: %d",
+  "freestylecraft.battle.lose": "Attempt failed! Attempts left: %d",
+  "freestylecraft.battle.gameover": "Defeated in battle vs %s.",
+  "freestylecraft.hud.wins": "Wins vs %s: %d",
+  "freestylecraft.key.menu": "Open FreestyleCraft Menu",
+  "freestylecraft.key.category": "FreestyleCraft"
+}
