@@ -51,11 +51,11 @@ public class FreestyleCraft {
      */
     @SubscribeEvent
     public void onLivingHurt(LivingHurtEvent event) {
-        if (event.getEntity().level().isClientSide()) return;
+        LivingEntity target = event.getEntity();
+        if (target.level().isClientSide()) return;
 
         // Гравець б'є моба
         if (event.getSource().getEntity() instanceof ServerPlayer player
-                && event.getEntity() instanceof LivingEntity target
                 && !(target instanceof Player)) {
             if (!BattleManager.hasActiveBattle(player.getUUID())) {
                 String mobId = target.getType().toShortString();
@@ -65,7 +65,7 @@ public class FreestyleCraft {
         }
 
         // Моб б'є гравця
-        if (event.getEntity() instanceof ServerPlayer player
+        if (target instanceof ServerPlayer player
                 && event.getSource().getEntity() instanceof LivingEntity attacker
                 && !(attacker instanceof Player)) {
             if (!BattleManager.hasActiveBattle(player.getUUID())) {
